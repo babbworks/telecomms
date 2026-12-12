@@ -1,0 +1,4 @@
+id,work,source_ids,observation_ids,status,posture,invariants_at_stake,owner_decision_needed,notes
+WORK-001,Full reads of four cited papers,SRC-002;SRC-003;SRC-004;SRC-005,OBS-001;OBS-002;OBS-003;OBS-004,parked,compare_as_is,none,promotion from parked,Abstracts checked 2026-12-12; no findings claimed until read
+WORK-002,Profile first ingest and its sources,SRC-001;SRC-002;SRC-003;SRC-004;SRC-005,OBS-005,parked,compare_as_is,none,promotion from parked,Separate synthesis speculation from verified source claims
+WORK-003,Compare profiled material against evolving spec,SRC-001;SRC-002;SRC-003;SRC-004;SRC-005,,parked,compare_as_is,to be stated at comparison time,promotion from parked; spec baseline,No spec text yet; comparison pending profiling

@@ -58,3 +58,6 @@ The mathematical key to unscramble the cosmic cipher may unlock the real singula
   full reads pending.
 - Profiling: pending. Comparison against spec: pending, spec not yet
   in repo.
+- Register: SRC-001 synthesis; SRC-002 to SRC-005 cited papers;
+  OBS-001 to OBS-005; WORK-001 to WORK-003 parked.
+  See `../register/`.
