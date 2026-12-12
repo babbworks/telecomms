@@ -54,10 +54,11 @@ The mathematical key to unscramble the cosmic cipher may unlock the real singula
 ## Profiling status
 
 - Ingested: 2026-12-12.
-- Read status: abstracts of the four sources checked 2026-12-12;
-  full reads pending.
-- Profiling: pending. Comparison against spec: pending, spec not yet
-  in repo.
+- Read status: SRC-002 and SRC-003 read in full 2026-12-12;
+  SRC-004 partial read; SRC-005 abstract only.
+- Profiling: first analysis 2026-12-12,
+  `../profiling/2026-12-12-cosmic-horizon-ledger-analysis.md`.
+  Comparison against spec: pending, spec not yet in repo.
 - Register: SRC-001 synthesis; SRC-002 to SRC-005 cited papers;
   OBS-001 to OBS-005; WORK-001 to WORK-003 parked.
   See `../register/`.

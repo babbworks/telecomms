@@ -18,5 +18,6 @@ A profile describes material in its own terms before any comparison:
 Profiling is not comparison and not adoption. Comparison against the
 evolving spec happens in `../comparisons/`, after profiling.
 
-No profiles yet; first ingest profiling is parked in
-`../register/suggested-work.csv`.
+First profile: `2026-12-12-cosmic-horizon-ledger-analysis.md`
+(2026-12-12). SRC-002 and SRC-003 read in full; SRC-004 partial
+read; SRC-005 abstract only.

@@ -1,4 +1,8 @@
 id,work,source_ids,observation_ids,status,posture,invariants_at_stake,owner_decision_needed,notes
-WORK-001,Full reads of four cited papers,SRC-002;SRC-003;SRC-004;SRC-005,OBS-001;OBS-002;OBS-003;OBS-004,parked,compare_as_is,none,promotion from parked,Abstracts checked 2026-12-12; no findings claimed until read
-WORK-002,Profile first ingest and its sources,SRC-001;SRC-002;SRC-003;SRC-004;SRC-005,OBS-005,parked,compare_as_is,none,promotion from parked,Separate synthesis speculation from verified source claims
+WORK-001,Full reads of four cited papers,SRC-002;SRC-003;SRC-004;SRC-005,OBS-001;OBS-002;OBS-003;OBS-004,active,compare_as_is,none,promotion from parked,"SRC-002 and SRC-003 read in full 2026-12-12; SRC-004 partial Sections 1-2,5,6; SRC-005 abstract only fetch failed"
+WORK-002,Profile first ingest and its sources,SRC-001;SRC-002;SRC-003;SRC-004;SRC-005,OBS-005,done,compare_as_is,none,promotion from parked,First analysis done 2026-12-12 research/profiling/2026-12-12-cosmic-horizon-ledger-analysis.md
 WORK-003,Compare profiled material against evolving spec,SRC-001;SRC-002;SRC-003;SRC-004;SRC-005,,parked,compare_as_is,to be stated at comparison time,promotion from parked; spec baseline,No spec text yet; comparison pending profiling
+WORK-004,"Full read SRC-005 and remainder of SRC-004 Sections 3-4,7-10",SRC-004;SRC-005,OBS-008;OBS-009,parked,compare_as_is,none,promotion from parked,Close provisional assessments
+WORK-005,Define measurable signature test for circuit-noise coupling claim or set aside,SRC-001;SRC-003,OBS-011,parked,compare_as_is,none,promotion from parked,Requires signal model spectrum amplitude correlation before any experiment
+WORK-006,Expert review of soft-hair completeness and cosmic horizon equivalence claims,SRC-001;SRC-002,OBS-006;OBS-010,parked,compare_as_is,none,promotion from parked,Independent physics review
+WORK-007,Spec comparison of design inspiration candidates once spec baseline exists,SRC-002;SRC-003;SRC-004;SRC-005,OBS-012,parked,revisionary_candidate,record layer invariants to be stated,promotion from parked; spec baseline,Posture B candidates parked; nothing adopted
